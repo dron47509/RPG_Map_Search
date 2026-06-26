@@ -1,0 +1,38 @@
+# Bytecode and cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE/OS metadata
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Local configuration
+.env
+
+# Generated data and assets
+data/
+maps_root/
+
+# Model weights and caches
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.faiss
+models/
+.cache/
+huggingface/
+open_clip/
+torch_cache/

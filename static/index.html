@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Поиск карт</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <div class="brand">Поиск карт</div>
+      <div class="controls">
+        <div class="mode-toggle" aria-label="Search mode">
+          <button type="button" class="mode-btn active" data-mode="folder">Folders</button>
+          <button type="button" class="mode-btn" data-mode="image">Images</button>
+        </div>
+        <input
+          id="search-input"
+          type="text"
+          placeholder="Введите запрос..."
+          autocomplete="off"
+        />
+        <button id="search-btn">Искать</button>
+        <button id="apply-tag-btn" class="ghost">Добавить тег</button>
+        <button id="apply-anti-tag-btn" class="ghost">Добавить антитег</button>
+        <button id="refresh-btn" class="ghost">Обновить индекс</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="results" id="results">
+        <div class="section-title">Результаты по папкам</div>
+        <div id="results-container" class="results-container"></div>
+        <div class="load-more-wrap">
+          <button id="load-more-btn" class="ghost">Загрузить еще</button>
+        </div>
+      </section>
+
+      <section class="preview" id="preview">
+        <div class="section-title">Превью</div>
+        <article class="preview-card">
+          <div class="preview-frame">
+            <img id="preview-image" alt="Предпросмотр" src="" />
+          </div>
+          <div class="preview-body">
+            <h2 id="preview-title">Ничего не выбрано</h2>
+            <p id="preview-caption" class="muted">
+              Введите запрос, чтобы увидеть карты.
+            </p>
+            <p id="preview-path" class="muted small"></p>
+            <div class="preview-tags">
+              <div class="tags-label">Теги:</div>
+              <div id="preview-tags" class="tag-list"></div>
+              <div class="tags-label">Антитеги:</div>
+              <div id="preview-anti-tags" class="tag-list"></div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

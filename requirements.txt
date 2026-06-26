@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic>=2.7,<3
+pydantic-settings>=2.2,<3
+torch
+open_clip_torch
+faiss-cpu
+pillow
+numpy
+opencv-python
+tqdm
+transformers
